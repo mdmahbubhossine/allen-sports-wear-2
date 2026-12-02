@@ -1,0 +1,6 @@
+{
+  "name": "Allen Sportswear — Custom Team Uniforms & Order Platform",
+  "description": "Custom team sports uniforms storefront, interactive jersey customizer, roster builder, and e-commerce backend for managing uniform orders and blank inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
